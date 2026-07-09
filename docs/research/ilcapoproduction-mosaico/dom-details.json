@@ -1,0 +1,420 @@
+{
+  "anchors": [
+    {
+      "i": 0,
+      "tag": "A",
+      "text": "C C O O N N T T A A C C T T S S",
+      "href": "mailto:info@ilcapoproduction.com",
+      "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none",
+      "box": {
+        "x": 48,
+        "y": 40,
+        "w": 122,
+        "h": 35
+      },
+      "styles": {
+        "fontFamily": "IvarDisplay, serif",
+        "fontSize": "30px",
+        "lineHeight": "30px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "relative",
+        "display": "inline-block",
+        "width": "122.375px",
+        "height": "35px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<a class=\"relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none\" href=\"mailto:info@ilcapoproduction.com\"><span class=\"relative inline-block overflow-hidden py-[0.25em] -my-[0.25em] px-[0.1em] -mx-[0.1em] font-ivar text-[21px] md:text-[30px] uppercase leading-none\"><span class=\"relative flex flex-wrap\" style=\"font-family:inherit;text-transform:inherit\"><span class=\"inline-flex whitespace-nowrap\" style=\"font-family:inherit;text-transform:inherit\"><span class=\"relative inline-block overflow-hidden\" style=\"font-family:inherit;text-transform:inherit;padding-left:0.1em;padding-right:0.1em;margin-left:-0.1em;margin-right:-0.1em\"><span class=\"block\" style=\"font-family: inherit; text-transform: inherit; transform: none;\">c</span><span class=\"absolute inset-0 flex items-center justify-center\" style=\"font-family:inherit;text-transform:inherit;transform:translateY(150%)\">c</span></span><span class=\"relative inline-block overflow-hidden\" style=\"font-family:"
+    },
+    {
+      "i": 1,
+      "tag": "BUTTON",
+      "text": "M M E E N N U U",
+      "href": null,
+      "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer",
+      "box": {
+        "x": 1325,
+        "y": 40,
+        "w": 67,
+        "h": 35
+      },
+      "styles": {
+        "fontFamily": "IvarDisplay, serif",
+        "fontSize": "30px",
+        "lineHeight": "30px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "relative",
+        "display": "inline-block",
+        "width": "66.5469px",
+        "height": "35px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<button class=\"relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer\"><span class=\"relative inline-block overflow-hidden py-[0.25em] -my-[0.25em] px-[0.1em] -mx-[0.1em] font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer\"><span class=\"relative flex flex-wrap\" style=\"font-family:inherit;text-transform:inherit\"><span class=\"inline-flex whitespace-nowrap\" style=\"font-family:inherit;text-transform:inherit\"><span class=\"relative inline-block overflow-hidden\" style=\"font-family:inherit;text-transform:inherit;padding-left:0.1em;padding-right:0.1em;margin-left:-0.1em;margin-right:-0.1em\"><span class=\"block\" style=\"font-family: inherit; text-transform: inherit; transform: none;\">m</span><span class=\"absolute inset-0 flex items-center justify-center\" style=\"font-family:inherit;text-transform:inherit;transform:translateY(150%)\">m</span></span><span class=\"relative inline-block overflow-hidden\" style=\"font-family:inher"
+    },
+    {
+      "i": 2,
+      "tag": "A",
+      "text": "",
+      "href": "https://www.ilcapoproduction.com/",
+      "cls": "",
+      "box": {
+        "x": 612,
+        "y": 20,
+        "w": 215,
+        "h": 138
+      },
+      "styles": {
+        "fontFamily": "HelveticaNeue, sans-serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "left": "auto",
+        "right": "auto",
+        "top": "auto",
+        "bottom": "auto",
+        "position": "static",
+        "display": "inline",
+        "width": "auto",
+        "height": "auto",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<a class=\"\" href=\"/\"><div class=\"relative w-full h-full flex items-center justify-center group pointer-events-auto\"><div class=\"h-full aspect-[800/512] logo-sprite-container\" style=\"background-color:#D60001;-webkit-mask-image:url(/logo-anim-new.png);mask-image:url(/logo-anim-new.png);-webkit-mask-position:0%;mask-position:0%\"></div></div></a>"
+    },
+    {
+      "i": 3,
+      "tag": "BUTTON",
+      "text": "Play",
+      "href": null,
+      "cls": "lg:hidden w-[70px] bg-[#D60001] text-black font-helvetica text-[14px] uppercase shrink-0 flex items-center justify-center pt-[3px] pointer-events-auto overflow-hidden",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "styles": {
+        "fontFamily": "HelveticaNeue, sans-serif",
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "color": "rgb(0, 0, 0)",
+        "left": "auto",
+        "right": "auto",
+        "top": "auto",
+        "bottom": "auto",
+        "position": "static",
+        "display": "none",
+        "width": "70px",
+        "height": "20px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<button class=\"lg:hidden w-[70px] bg-[#D60001] text-black font-helvetica text-[14px] uppercase shrink-0 flex items-center justify-center pt-[3px] pointer-events-auto overflow-hidden\" style=\"line-height: 20px; opacity: 1; height: 20px; margin-top: 40px; transform: none;\">Play</button>"
+    },
+    {
+      "i": 4,
+      "tag": "BUTTON",
+      "text": "I I N N F F O O",
+      "href": null,
+      "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer text-brand-red",
+      "box": {
+        "x": 48,
+        "y": 943,
+        "w": 54,
+        "h": 35
+      },
+      "styles": {
+        "fontFamily": "IvarDisplay, serif",
+        "fontSize": "30px",
+        "lineHeight": "30px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "relative",
+        "display": "inline-block",
+        "width": "54.0156px",
+        "height": "35px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<button class=\"relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer text-brand-red\"><span class=\"relative inline-block overflow-hidden py-[0.25em] -my-[0.25em] px-[0.1em] -mx-[0.1em] font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer text-brand-red\"><span class=\"relative flex flex-wrap\" style=\"font-family:inherit;text-transform:inherit\"><span class=\"inline-flex whitespace-nowrap\" style=\"font-family:inherit;text-transform:inherit\"><span class=\"relative inline-block overflow-hidden\" style=\"font-family:inherit;text-transform:inherit;padding-left:0.1em;padding-right:0.1em;margin-left:-0.1em;margin-right:-0.1em\"><span class=\"block\" style=\"font-family:inherit;text-transform:inherit;transform:none\">I</span><span class=\"absolute inset-0 flex items-center justify-center\" style=\"font-family:inherit;text-transform:inherit;transform:translateY(150%)\">I</span></span><span class=\"relative inline-block overflow-hidden\" "
+    },
+    {
+      "i": 5,
+      "tag": "A",
+      "text": "I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M",
+      "href": "mailto:info@ilcapoproduction.com",
+      "cls": "relative isolate group inline-block text-[15px] md:text-[21px] font-helvetica uppercase",
+      "box": {
+        "x": 232,
+        "y": 493,
+        "w": 334,
+        "h": 40
+      },
+      "styles": {
+        "fontFamily": "HelveticaNeue, sans-serif",
+        "fontSize": "21px",
+        "lineHeight": "31.5px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "relative",
+        "display": "inline-block",
+        "width": "334.016px",
+        "height": "40px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<a class=\"relative isolate group inline-block text-[15px] md:text-[21px] font-helvetica uppercase\" href=\"mailto:info@ilcapoproduction.com\"><span class=\"relative inline-block overflow-hidden py-[0.25em] -my-[0.25em] px-[0.1em] -mx-[0.1em] text-[15px] md:text-[21px] font-helvetica uppercase\"><span class=\"relative flex flex-wrap\" style=\"font-family: inherit; text-transform: inherit;\"><span class=\"inline-flex whitespace-nowrap\" style=\"font-family: inherit; text-transform: inherit;\"><span class=\"relative inline-block overflow-hidden\" style=\"font-family: inherit; text-transform: inherit; padding-left: 0.1em; padding-right: 0.1em; margin-left: -0.1em; margin-right: -0.1em;\"><span class=\"block\" style=\"font-family: inherit; text-transform: inherit; transform: none;\">i</span><span class=\"absolute inset-0 flex items-center justify-center\" style=\"font-family: inherit; text-transform: inherit; transform: translateY(150%);\">i</span></span><span class=\"relative inline-block overflow-hidden\" style=\"fo"
+    },
+    {
+      "i": 6,
+      "tag": "A",
+      "text": "@ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N",
+      "href": "https://www.instagram.com/ilcapo_production/",
+      "cls": "relative isolate group inline-block text-[15px] md:text-[21px] font-helvetica uppercase",
+      "box": {
+        "x": 967,
+        "y": 493,
+        "w": 241,
+        "h": 40
+      },
+      "styles": {
+        "fontFamily": "HelveticaNeue, sans-serif",
+        "fontSize": "21px",
+        "lineHeight": "31.5px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "relative",
+        "display": "inline-block",
+        "width": "240.578px",
+        "height": "40px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<a class=\"relative isolate group inline-block text-[15px] md:text-[21px] font-helvetica uppercase\" href=\"https://www.instagram.com/ilcapo_production/\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"relative inline-block overflow-hidden py-[0.25em] -my-[0.25em] px-[0.1em] -mx-[0.1em] text-[15px] md:text-[21px] font-helvetica uppercase\"><span class=\"relative flex flex-wrap\" style=\"font-family: inherit; text-transform: inherit;\"><span class=\"inline-flex whitespace-nowrap\" style=\"font-family: inherit; text-transform: inherit;\"><span class=\"relative inline-block overflow-hidden\" style=\"font-family: inherit; text-transform: inherit; padding-left: 0.1em; padding-right: 0.1em; margin-left: -0.1em; margin-right: -0.1em;\"><span class=\"block\" style=\"font-family: inherit; text-transform: inherit; transform: none;\">@</span><span class=\"absolute inset-0 flex items-center justify-center\" style=\"font-family: inherit; text-transform: inherit; transform: translateY(150%);\">@</span></span><span c"
+    },
+    {
+      "i": 7,
+      "tag": "A",
+      "text": "C C R R E E D D I I T T S S",
+      "href": "https://auge-xp.com/",
+      "cls": "relative isolate group inline-block text-[15px] md:text-[21px] font-helvetica uppercase",
+      "box": {
+        "x": 1304,
+        "y": 1576,
+        "w": 88,
+        "h": 40
+      },
+      "styles": {
+        "fontFamily": "HelveticaNeue, sans-serif",
+        "fontSize": "21px",
+        "lineHeight": "31.5px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "relative",
+        "display": "inline-block",
+        "width": "88.3281px",
+        "height": "40px",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<a class=\"relative isolate group inline-block text-[15px] md:text-[21px] font-helvetica uppercase\" href=\"https://auge-xp.com/\" target=\"_blank\" rel=\"noopener noreferrer\"><span class=\"relative inline-block overflow-hidden py-[0.25em] -my-[0.25em] px-[0.1em] -mx-[0.1em] text-[15px] md:text-[21px] font-helvetica uppercase\"><span class=\"relative flex flex-wrap\" style=\"font-family: inherit; text-transform: inherit;\"><span class=\"inline-flex whitespace-nowrap\" style=\"font-family: inherit; text-transform: inherit;\"><span class=\"relative inline-block overflow-hidden\" style=\"font-family: inherit; text-transform: inherit; padding-left: 0.1em; padding-right: 0.1em; margin-left: -0.1em; margin-right: -0.1em;\"><span class=\"block\" style=\"font-family: inherit; text-transform: inherit; transform: none;\">C</span><span class=\"absolute inset-0 flex items-center justify-center\" style=\"font-family: inherit; text-transform: inherit; transform: translateY(150%);\">C</span></span><span class=\"relative inline-bl"
+    }
+  ],
+  "svgs": [],
+  "imgs": [
+    {
+      "i": 0,
+      "src": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "cls": "absolute inset-0 w-full h-full object-cover z-0",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 1440,
+        "h": 1000
+      },
+      "styles": {
+        "fontFamily": "IvarDisplay, serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "left": "0px",
+        "right": "0px",
+        "top": "0px",
+        "bottom": "0px",
+        "position": "absolute",
+        "display": "block",
+        "width": "1440px",
+        "height": "1000px",
+        "transform": "none",
+        "zIndex": "0"
+      }
+    }
+  ],
+  "video": [
+    {
+      "i": 0,
+      "src": "https://player.vimeo.com/progressive_redirect/download/1175890468/rendition/1080p/buccellati_reel_01%20%281080p%29.mp4?loc=external&signature=092dd882e225030d5a9ffcb86f312b4cd86b5251dbbe3116cc07fcd6af5b00c8",
+      "poster": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "cls": "hidden",
+      "box": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "styles": {
+        "fontFamily": "IvarDisplay, serif",
+        "fontSize": "16px",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "left": "auto",
+        "right": "auto",
+        "top": "auto",
+        "bottom": "auto",
+        "position": "static",
+        "display": "none",
+        "width": "auto",
+        "height": "auto",
+        "transform": "none",
+        "zIndex": "auto"
+      },
+      "html": "<video src=\"https://player.vimeo.com/progressive_redirect/download/1175890468/rendition/1080p/buccellati_reel_01%20%281080p%29.mp4?loc=external&amp;signature=092dd882e225030d5a9ffcb86f312b4cd86b5251dbbe3116cc07fcd6af5b00c8\" poster=\"https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&amp;q=90\" autoplay=\"\" muted=\"\" loop=\"\" playsinline=\"\" crossorigin=\"anonymous\" class=\"hidden\"></video>"
+    }
+  ],
+  "scripts": [
+    "https://www.ilcapoproduction.com/_next/static/chunks/edf728ade32a04ce.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/0d1bcf8db95909b4.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/turbopack-3862beb597915834.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/ff1a16fafef87110.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/d2be314c3ece3fbe.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/d3d726a6315d59ed.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/58a3ea31abea3e8a.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/0fc98d248f24eaab.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/f49203effab8e9ae.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/aee1860ab375d4f3.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/8c0489a7f7b9b77d.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/d425ebca09a026d1.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/a6dad97d9634a72d.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/d1e52e15299d1d9d.js",
+    "https://www.ilcapoproduction.com/_next/static/chunks/74ff574e9ce7c773.js"
+  ],
+  "links": [
+    {
+      "rel": "preload",
+      "href": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "as": "image",
+      "type": ""
+    },
+    {
+      "rel": "stylesheet",
+      "href": "https://www.ilcapoproduction.com/_next/static/chunks/513d1bee73f975d3.css",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "preload",
+      "href": "https://www.ilcapoproduction.com/_next/static/chunks/74ff574e9ce7c773.js",
+      "as": "script",
+      "type": ""
+    },
+    {
+      "rel": "manifest",
+      "href": "https://www.ilcapoproduction.com/favicon/site.webmanifest",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "canonical",
+      "href": "https://www.ilcapoproduction.com/project/mosaico/",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "shortcut icon",
+      "href": "https://www.ilcapoproduction.com/favicon/favicon.ico",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.ilcapoproduction.com/favicon.ico?favicon.0b3bf435.ico",
+      "as": "",
+      "type": "image/x-icon"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.ilcapoproduction.com/favicon/favicon-32x32.png",
+      "as": "",
+      "type": "image/png"
+    },
+    {
+      "rel": "icon",
+      "href": "https://www.ilcapoproduction.com/favicon/favicon-16x16.png",
+      "as": "",
+      "type": "image/png"
+    },
+    {
+      "rel": "apple-touch-icon",
+      "href": "https://www.ilcapoproduction.com/favicon/apple-touch-icon.png",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "prefetch",
+      "href": "https://player.vimeo.com/progressive_redirect/download/1175890468/rendition/1080p/buccellati_reel_01%20%281080p%29.mp4?loc=external&signature=092dd882e225030d5a9ffcb86f312b4cd86b5251dbbe3116cc07fcd6af5b00c8",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "prefetch",
+      "href": "https://player.vimeo.com/progressive_redirect/download/840934077/rendition/1080p/buccellati_mosaico_master_%28con_color_aggiornata%29%20%281080p%29.mp4?loc=external&signature=4a62e203aee2538d501c4c98b7e6054e99ba2d1bf0656ca372d27eca0e15d0f6",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "prefetch",
+      "href": "https://player.vimeo.com/progressive_redirect/download/1175889508/rendition/1080p/tabi_reel_01%20%281080p%29.mp4?loc=external&signature=28c7f34c6618d8e6dfde8df4a5915fc6636970babd059f5c5211b82ef82ed5ba",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "prefetch",
+      "href": "https://player.vimeo.com/progressive_redirect/download/1175890127/rendition/1080p/valentinodanslepavillondesfolies_reel_01%20%281080p%29.mp4?loc=external&signature=80a047af44cabbe1e6633a468f3f2c40e8b5f3786a221831dd0af723d19c0e97",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "prefetch",
+      "href": "https://player.vimeo.com/progressive_redirect/download/1175891418/rendition/1080p/gucci2020_makethestrangebeautiful_reel_01%20%281080p%29.mp4?loc=external&signature=92eb2e4f44885eda8d0e945042bfbd939641aef0c5c6f70cf4b2d771edae6e9c",
+      "as": "",
+      "type": ""
+    },
+    {
+      "rel": "prefetch",
+      "href": "https://player.vimeo.com/progressive_redirect/download/1175892370/rendition/1080p/bottura_reel_01%20%281080p%29.mp4?loc=external&signature=e64325e51af0b2c0937933ee2d673a7ae2d7febc08af5a92db3fa63991b8e434",
+      "as": "",
+      "type": ""
+    }
+  ]
+}

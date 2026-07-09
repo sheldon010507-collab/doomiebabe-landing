@@ -1,0 +1,29 @@
+[
+  {
+    "label": "INFO",
+    "before": {
+      "y": 0,
+      "text": "C C O O N N T T A A C C T T S S M M E E N N U U B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M I I N N F F O O CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+      "url": "https://www.ilcapoproduction.com/project/mosaico/"
+    },
+    "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('INFO', { exact: true }).first()\u001b[22m\n"
+  },
+  {
+    "label": "MENU",
+    "before": {
+      "y": 0,
+      "text": "C C O O N N T T A A C C T T S S M M E E N N U U B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M I I N N F F O O CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+      "url": "https://www.ilcapoproduction.com/project/mosaico/"
+    },
+    "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('MENU', { exact: true }).first()\u001b[22m\n"
+  },
+  {
+    "label": "CONTACTS",
+    "before": {
+      "y": 0,
+      "text": "C C O O N N T T A A C C T T S S M M E E N N U U B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M I I N N F F O O CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+      "url": "https://www.ilcapoproduction.com/project/mosaico/"
+    },
+    "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText('CONTACTS', { exact: true }).first()\u001b[22m\n"
+  }
+]

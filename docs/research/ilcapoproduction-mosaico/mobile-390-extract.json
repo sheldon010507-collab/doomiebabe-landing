@@ -1,0 +1,338 @@
+{
+  "title": "Mosaico | Il Capo Production",
+  "url": "https://www.ilcapoproduction.com/project/mosaico/",
+  "scrollHeight": 844,
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "bodyText": "C C O O N N T T A A C C T T S S M M E E N N U U B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M PLAY I I N N F F O O CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+  "fonts": [
+    "IvarDisplay, serif",
+    "HelveticaNeue, sans-serif"
+  ],
+  "colors": [
+    "rgb(0, 0, 0)",
+    "rgb(214, 0, 1)",
+    "rgba(255, 255, 255, 0)",
+    "rgba(255, 255, 255, 0.4)"
+  ],
+  "links": [
+    {
+      "text": "C\nC\nO\nO\nN\nN\nT\nT\nA\nA\nC\nC\nT\nT\nS\nS",
+      "href": "mailto:info@ilcapoproduction.com"
+    },
+    {
+      "text": "",
+      "href": "https://www.ilcapoproduction.com/"
+    },
+    {
+      "text": "I\nI\nN\nN\nF\nF\nO\nO\n@\n@\nI\nI\nL\nL\nC\nC\nA\nA\nP\nP\nO\nO\nP\nP\nR\nR\nO\nO\nD\nD\nU\nU\nC\nC\nT\nT\nI\nI\nO\nO\nN\nN\n.\n.\nC\nC\nO\nO\nM\nM",
+      "href": "mailto:info@ilcapoproduction.com"
+    },
+    {
+      "text": "@\n@\nI\nI\nL\nL\nC\nC\nA\nA\nP\nP\nO\nO\n_\n_\nP\nP\nR\nR\nO\nO\nD\nD\nU\nU\nC\nC\nT\nT\nI\nI\nO\nO\nN\nN",
+      "href": "https://www.instagram.com/ilcapo_production/"
+    },
+    {
+      "text": "C\nC\nR\nR\nE\nE\nD\nD\nI\nI\nT\nT\nS\nS",
+      "href": "https://auge-xp.com/"
+    }
+  ],
+  "images": [
+    {
+      "src": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "alt": "",
+      "width": 1920,
+      "height": 1080,
+      "className": "absolute inset-0 w-full h-full object-cover z-0"
+    }
+  ],
+  "videos": [
+    {
+      "src": "https://player.vimeo.com/progressive_redirect/download/1175890468/rendition/1080p/buccellati_reel_01%20%281080p%29.mp4?loc=external&signature=092dd882e225030d5a9ffcb86f312b4cd86b5251dbbe3116cc07fcd6af5b00c8",
+      "poster": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "autoplay": true,
+      "loop": true,
+      "muted": true
+    }
+  ],
+  "backgroundImages": [],
+  "favicons": [
+    {
+      "href": "https://www.ilcapoproduction.com/favicon/favicon.ico",
+      "sizes": "",
+      "rel": "shortcut icon"
+    },
+    {
+      "href": "https://www.ilcapoproduction.com/favicon.ico?favicon.0b3bf435.ico",
+      "sizes": "256x256",
+      "rel": "icon"
+    },
+    {
+      "href": "https://www.ilcapoproduction.com/favicon/favicon-32x32.png",
+      "sizes": "32x32",
+      "rel": "icon"
+    },
+    {
+      "href": "https://www.ilcapoproduction.com/favicon/favicon-16x16.png",
+      "sizes": "16x16",
+      "rel": "icon"
+    },
+    {
+      "href": "https://www.ilcapoproduction.com/favicon/apple-touch-icon.png",
+      "sizes": "",
+      "rel": "apple-touch-icon"
+    }
+  ],
+  "metas": [
+    {
+      "name": "viewport",
+      "property": null,
+      "content": "width=device-width, initial-scale=1"
+    },
+    {
+      "name": "description",
+      "property": null,
+      "content": "Buccellati - Bren heritage film - DIRECTOR Yuri Ancarani PRODUCTION Dugong Films ASSISTANT DIRECTOR Virginia Garra COMPOSITING Thomas Pilani COLOR Augustus Color Srl"
+    },
+    {
+      "name": null,
+      "property": "og:title",
+      "content": "Mosaico | Il Capo Production"
+    },
+    {
+      "name": null,
+      "property": "og:description",
+      "content": "Buccellati - Bren heritage film - DIRECTOR Yuri Ancarani PRODUCTION Dugong Films ASSISTANT DIRECTOR Virginia Garra COMPOSITING Thomas Pilani COLOR Augustus Color Srl"
+    },
+    {
+      "name": null,
+      "property": "og:url",
+      "content": "https://www.ilcapoproduction.com/project/mosaico/"
+    },
+    {
+      "name": null,
+      "property": "og:image",
+      "content": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90"
+    },
+    {
+      "name": null,
+      "property": "og:image:width",
+      "content": "1200"
+    },
+    {
+      "name": null,
+      "property": "og:image:height",
+      "content": "630"
+    },
+    {
+      "name": null,
+      "property": "og:type",
+      "content": "article"
+    },
+    {
+      "name": "twitter:card",
+      "property": null,
+      "content": "summary_large_image"
+    },
+    {
+      "name": "twitter:title",
+      "property": null,
+      "content": "Mosaico | Il Capo Production"
+    },
+    {
+      "name": "twitter:description",
+      "property": null,
+      "content": "Buccellati - Bren heritage film - DIRECTOR Yuri Ancarani PRODUCTION Dugong Films ASSISTANT DIRECTOR Virginia Garra COMPOSITING Thomas Pilani COLOR Augustus Color Srl"
+    },
+    {
+      "name": "twitter:image",
+      "property": null,
+      "content": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90"
+    }
+  ],
+  "sections": [
+    {
+      "index": 0,
+      "tag": "header",
+      "id": null,
+      "classes": [
+        "fixed",
+        "top-[20px]",
+        "lg:top-[40px]",
+        "left-0",
+        "w-full",
+        "z-[150]",
+        "pointer-events-none"
+      ],
+      "text": "C C O O N N T T A A C C T T S S M M E E N N U U",
+      "rect": {
+        "x": 0,
+        "y": 20,
+        "width": 390,
+        "height": 28
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "IvarDisplay, serif",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "width": "390px",
+        "height": "28px",
+        "display": "block",
+        "flexDirection": "row",
+        "position": "fixed",
+        "top": "20px",
+        "zIndex": "150",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "images": [],
+      "videos": []
+    },
+    {
+      "index": 1,
+      "tag": "div",
+      "id": null,
+      "classes": [
+        "relative",
+        "h-dvh",
+        "w-full",
+        "overflow-hidden",
+        "sticky",
+        "top-0",
+        "z-0"
+      ],
+      "text": "B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M PLAY I I N N F F O O",
+      "rect": {
+        "x": 0,
+        "y": 0,
+        "width": 390,
+        "height": 844
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "IvarDisplay, serif",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "background": "rgba(0, 0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "width": "390px",
+        "height": "844px",
+        "display": "block",
+        "flexDirection": "row",
+        "position": "sticky",
+        "zIndex": "0",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "images": [
+        {
+          "src": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+          "alt": "",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "videos": [
+        {
+          "src": "https://player.vimeo.com/progressive_redirect/download/1175890468/rendition/1080p/buccellati_reel_01%20%281080p%29.mp4?loc=external&signature=092dd882e225030d5a9ffcb86f312b4cd86b5251dbbe3116cc07fcd6af5b00c8",
+          "poster": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+          "autoplay": true,
+          "loop": true,
+          "muted": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "tag": "div",
+      "id": null,
+      "classes": [
+        "relative",
+        "z-40",
+        "bg-black"
+      ],
+      "text": "CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+      "rect": {
+        "x": 0,
+        "y": 844,
+        "width": 390,
+        "height": 435
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "IvarDisplay, serif",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "background": "rgb(0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "width": "390px",
+        "height": "435px",
+        "display": "block",
+        "flexDirection": "row",
+        "position": "relative",
+        "zIndex": "40",
+        "opacity": "1",
+        "transition": "all",
+        "objectFit": "fill"
+      },
+      "images": [],
+      "videos": []
+    },
+    {
+      "index": 3,
+      "tag": "footer",
+      "id": null,
+      "classes": [
+        "relative",
+        "w-full",
+        "flex",
+        "flex-col",
+        "justify-between",
+        "px-6",
+        "lg:px-12",
+        "py-8",
+        "transition-colors",
+        "duration-700",
+        "z-30",
+        "h-auto"
+      ],
+      "text": "CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+      "rect": {
+        "x": 0,
+        "y": 844,
+        "width": 390,
+        "height": 435
+      },
+      "styles": {
+        "fontSize": "16px",
+        "fontWeight": "400",
+        "fontFamily": "IvarDisplay, serif",
+        "lineHeight": "24px",
+        "color": "rgb(214, 0, 1)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "background": "rgb(0, 0, 0) none repeat scroll 0% 0% / auto padding-box border-box",
+        "padding": "32px 24px",
+        "width": "390px",
+        "height": "435px",
+        "display": "flex",
+        "flexDirection": "column",
+        "justifyContent": "space-between",
+        "position": "relative",
+        "zIndex": "30",
+        "opacity": "1",
+        "transition": "color 0.7s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.7s cubic-bezier(0.4, 0, 0.2, 1), border-color 0.7s cubic-bezier(0.4, 0, 0.2, 1), outline-color 0.7s cubic-bezier(0.4, 0, 0.2, 1), text-decoration-color 0.7s cubic-bezier(0.4, 0, 0.2, 1), fill 0.7s cubic-bezier(0.4, 0, 0.2, 1), stroke 0.7s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-from 0.7s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-via 0.7s cubic-bezier(0.4, 0, 0.2, 1), --tw-gradient-to 0.7s cubic-bezier(0.4, 0, 0.2, 1)",
+        "objectFit": "fill"
+      },
+      "images": [],
+      "videos": []
+    }
+  ]
+}

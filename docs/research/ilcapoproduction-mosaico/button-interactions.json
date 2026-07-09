@@ -1,0 +1,85 @@
+[
+  {
+    "action": {
+      "name": "menu",
+      "selector": "button",
+      "nth": 0
+    },
+    "state": {
+      "y": 0,
+      "url": "https://www.ilcapoproduction.com/project/mosaico/",
+      "text": "C C O O N N T T A A C C T T S S C C L L O O S S E E 0 0 1 1 M M A A I I S S O O N N M M A A R R G G I I E E L L A A A A T T A A B B I I F F I I L L M M 0 0 2 2 W W E E B B U U I I L L D D T T H H E E P P O O W W E E R R O O F F W W O O R R K K 0 0 3 3 J J U U V V E E N N T T U U S S - - A A R R T T I I S S S S I I M M A A I I L L T T A A P P P P E E T T O O V V E E R R D D E E 0 0 4 4 V V A A L L E E N N T T I I N N O O D D A A N N S S V V A A L L E E N N T T I I N N O O L L E E P P A A V V I I L L L L O O N N D D E E S S F F O O L L I I E E S S 0 0 5 5 S S A A I I N N T T L L A A U U R R E E N N T T W W O O M M E E N N ' ' S S S S U U M M M M E E R R 2 2 4 4 0 0 6 6 B B U U C C C C E E L L L L A A T T I I M M O O S S A A I I C C O O 0 0 7 7 G G U U C C C C I I M M A A K K E E T T H H E E S S T T R R A A N N G G E E B B E E A A U U T T I I F F U U L L 0 0 8 8 G G U U C C C C I I M M A A I I S S O O N N D D E E L L ' ' A A M M O O U U R R 0 0 9 9 G G U U C C C C I I N N O O T T E E S S O O N N G G U U C C C C I I 1 1 0 0 T T H H E E N N E E W W Y Y O O R R K K T T I I M M E E S S T T H H E E S S O O U U N N D D S S O O F F M M A A S S S S I I M M O O B B O O T T T T U U R R A A ' ' S S L L A A S S A A G G N N A A 1 1 1 1 M M A A S S S S E E T T O O T T H H E E A A U U R R A A O O F F M M A A S S S S E E T T O O B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M I I N N F F O O CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O",
+      "buttons": [
+        {
+          "i": 0,
+          "text": "C C L L O O S S E E",
+          "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer",
+          "box": {
+            "x": 1319.546875,
+            "y": 3,
+            "w": 72.453125,
+            "h": 35
+          }
+        },
+        {
+          "i": 1,
+          "text": "Play",
+          "cls": "lg:hidden w-[70px] bg-[#D60001] text-black font-helvetica text-[14px] uppercase shrink-0 flex items-center justify-center pt-[3px] pointer-events-auto overflow-hidden",
+          "box": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "i": 2,
+          "text": "I I N N F F O O",
+          "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer text-brand-red",
+          "box": {
+            "x": 115.19999694824219,
+            "y": 932,
+            "w": 48.61405944824219,
+            "h": 31.5
+          }
+        }
+      ]
+    }
+  },
+  {
+    "action": {
+      "name": "info",
+      "selector": "button",
+      "nth": 2
+    },
+    "state": {
+      "y": 0,
+      "url": "https://www.ilcapoproduction.com/project/mosaico/",
+      "text": "C C O O N N T T A A C C T T S S M M E E N N U U B U C C E L L A T I M O S A I C O B R E N H E R I T A G E F I L M D I R E C T O R Y u r i A n c a r a n i P R O D U C T I O N D u g o n g F i l m s A S S I S T A N T D I R E C T O R V i r g i n i a G a r r a C O M P O S I T I N G T h o m a s P i l a n i C O L O R A u g u s t u s C o l o r S r l C C L L O O S S E E CONTACTS I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M FOLLOW @ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N ©2026 - P.IVA 02793910395 C C R R E E D D I I T T S S",
+      "buttons": [
+        {
+          "i": 0,
+          "text": "M M E E N N U U",
+          "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer",
+          "box": {
+            "x": 1325.453125,
+            "y": 3,
+            "w": 66.546875,
+            "h": 35
+          }
+        },
+        {
+          "i": 1,
+          "text": "C C L L O O S S E E",
+          "cls": "relative isolate group inline-block font-ivar text-[21px] md:text-[30px] uppercase leading-none cursor-pointer text-brand-red",
+          "box": {
+            "x": 48,
+            "y": 943,
+            "w": 72.453125,
+            "h": 35
+          }
+        }
+      ]
+    }
+  }
+]

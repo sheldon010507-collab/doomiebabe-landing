@@ -1,0 +1,199 @@
+{
+  "images": [
+    {
+      "i": 0,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc8JGXnQHGY2P3_TABI_05.jpg?auto=format,compress&q=90",
+      "alt": "A Tabi Film",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 501,
+        "y": 354,
+        "w": 437,
+        "h": 219
+      }
+    },
+    {
+      "i": 1,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc8pGXnQHGY2P5_WEBUILD_09.jpg?auto=format,compress&q=90",
+      "alt": "The Power Of Work",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 501,
+        "y": 605,
+        "w": 437,
+        "h": 219
+      }
+    },
+    {
+      "i": 2,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc7pGXnQHGY2P0_ITV_02.jpg?auto=format,compress&q=90",
+      "alt": "Il Tappeto Verde",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 501,
+        "y": 855,
+        "w": 437,
+        "h": 219
+      }
+    },
+    {
+      "i": 3,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc8ZGXnQHGY2P4_VALENTINO_01.jpg?auto=format,compress&q=90",
+      "alt": "Dans Valentino Le Pavillon Des Folies",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 1089,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 4,
+      "src": "https://images.prismic.io/ilcapo-augexp/aeCbU51ZCF7ETPQG_YSL1.jpg?auto=format,compress&q=90",
+      "alt": "Women's Summer 24",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 1340,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 5,
+      "src": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "alt": "Mosaico",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 1591,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 6,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc7JGXnQHGY2Py_GUCCI_MAKETHESTRANGEBEAUTIFUL_02.jpg?auto=format,compress&q=90",
+      "alt": "Make The Strange Beautiful",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 1841,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 7,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc65GXnQHGY2Px_GUCCI_MAISONDELAMOUR_01.jpg?auto=format,compress&q=90",
+      "alt": "Maison De L'Amour",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 2092,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 8,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc7ZGXnQHGY2Pz_GUCCI_NOTESONGUCCI_03.jpg?auto=format,compress&q=90",
+      "alt": "Notes On Gucci",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 2343,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 9,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc6ZGXnQHGY2Pu_BOTTURA_01.jpg?auto=format,compress&q=90",
+      "alt": "The Sounds Of Massimo Bottura's Lasagna",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 2593,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 10,
+      "src": "https://images.prismic.io/ilcapo-augexp/acEc75GXnQHGY2P1_MASSETO_03.jpg?auto=format,compress&q=90",
+      "alt": "The Aura Of Masseto",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover",
+      "box": {
+        "x": 469,
+        "y": 2844,
+        "w": 503,
+        "h": 251
+      }
+    },
+    {
+      "i": 11,
+      "src": "https://images.prismic.io/ilcapo-augexp/acELupGXnQHGY2BO_BUCCELLATI_03.jpg?auto=format,compress&q=90",
+      "alt": "",
+      "w": 1920,
+      "h": 1080,
+      "cls": "absolute inset-0 w-full h-full object-cover z-0",
+      "box": {
+        "x": 72,
+        "y": 50,
+        "w": 1296,
+        "h": 900
+      }
+    }
+  ],
+  "links": [
+    {
+      "i": 0,
+      "href": "mailto:info@ilcapoproduction.com",
+      "text": "C C O O N N T T A A C C T T S S"
+    },
+    {
+      "i": 1,
+      "href": "https://www.ilcapoproduction.com/",
+      "text": ""
+    },
+    {
+      "i": 2,
+      "href": "mailto:info@ilcapoproduction.com",
+      "text": "I I N N F F O O @ @ I I L L C C A A P P O O P P R R O O D D U U C C T T I I O O N N . . C C O O M M"
+    },
+    {
+      "i": 3,
+      "href": "https://www.instagram.com/ilcapo_production/",
+      "text": "@ @ I I L L C C A A P P O O _ _ P P R R O O D D U U C C T T I I O O N N"
+    },
+    {
+      "i": 4,
+      "href": "https://auge-xp.com/",
+      "text": "C C R R E E D D I I T T S S"
+    }
+  ]
+}

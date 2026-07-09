@@ -1,0 +1,22 @@
+{
+  "desktop": {
+    "scrollHeight": 1568,
+    "title": "Mosaico | Il Capo Production",
+    "buttons": [
+      "MENU",
+      "Play",
+      "CLOSE"
+    ],
+    "hero": "Mosaico"
+  },
+  "mobile": {
+    "scrollHeight": 1279,
+    "title": "Mosaico | Il Capo Production",
+    "buttons": [
+      "MENU",
+      "PLAY",
+      "CLOSE"
+    ],
+    "hero": "Mosaico"
+  }
+}
